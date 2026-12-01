@@ -4,7 +4,7 @@
     <section v-if="isLoading">
         <Spinner/>
     </section>
-    <section id="gallery" v-for='(image, i) in gallery' :key='i'>
+    <section  v-else id="gallery" v-for='(image, i) in gallery' :key='i'>
         <img :src="image.img">
     </section>
 </template>

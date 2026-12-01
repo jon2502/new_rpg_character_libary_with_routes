@@ -2,7 +2,7 @@
     <section v-if="isLoading">
         <Spinner/>
     </section>
-    <section id="characteSelctor">
+    <section  v-else id="characteSelctor">
         <div v-for='(character) in characters' :key='character.name' class="character-item">
             <!-- : placeres forand to så at vi kan binde data fra chracter til character detain parametern name -->
             <router-link :to="{ name: 'character Detail', params: {name: character.name, }}">

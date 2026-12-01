@@ -2,7 +2,7 @@
     <section v-if="isLoading">
         <Spinner/>
     </section>
-     <section id="Grid">
+     <section v-else id="Grid">
         <div >
             <h1>{{ character.name }}</h1>
             <component v-for="text in character.text_content" :is="text.tag">{{ text.text }}</component>
