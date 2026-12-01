@@ -23,8 +23,8 @@
     const getgallery = async () => {
         isLoading.value = true
         const url = props.name
-            ? `https://rpg-character-library-api.onrender.com/gallery/${props.name}`
-            : `https://rpg-character-library-api.onrender.com/gallery`
+            ? `https://rpg-character-library-api.vercel.app/gallery/${props.name}`
+            : `https://rpg-character-library-api.vercel.app/gallery`
         const response = await fetch(url)
         const data = await response.json()
         const name = props.name

@@ -25,7 +25,7 @@
     
     const getfiles = async () => {
         isLoading.value = true
-        const response = await fetch(`https://rpg-character-library-api.onrender.com/downloads`)
+        const response = await fetch(`https://rpg-character-library-api.vercel.app/downloads`)
         const data = await response.json()
         isLoading.value = false
         downloads.value = data

@@ -27,7 +27,7 @@
 
     const getcharacter = async () => {
         isLoading.value = true
-        const response = await fetch(`https://rpg-character-library-api.onrender.com/characters/${props.name}`)
+        const response = await fetch(`https://rpg-character-library-api.vercel.app/characters/${props.name}`)
         const data = await response.json()
         isLoading.value = false
         character.value = data
